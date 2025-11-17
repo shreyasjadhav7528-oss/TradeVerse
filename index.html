@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TradeVerse | Unified Algo Trading</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="logo">TradeVerse</div>
+      <nav class="main-nav">
+        <a href="#features">Features</a>
+        <a href="#brokers">Broker Connect</a>
+        <a href="#platform">Platform</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button class="cta-button">Start Free Trial</button>
+      <button class="menu-toggle" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-text">
+          <p class="tag">Unified Algo Trading</p>
+          <h1>Deploy resilient strategies to any Indian or global broker.</h1>
+          <p class="subtitle">
+            TradeVerse connects your models to NSE, BSE, MCX, and global FX brokers with resilient execution, smart risk controls, and real-time monitoring.
+          </p>
+          <div class="cta-group">
+            <a class="primary" href="#pricing">Build Your Stack</a>
+            <a class="secondary" href="#platform">See Platform in Action</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>₹18B+</strong>
+              <span>Monthly turnover</span>
+            </div>
+            <div>
+              <strong>120+</strong>
+              <span>Broker connections</span>
+            </div>
+            <div>
+              <strong>45ms</strong>
+              <span>Median execution latency</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="dashboard-card">
+            <header>
+              <span>Live Strategy Pulse</span>
+              <button>⋮</button>
+            </header>
+            <div class="chart">
+              <div class="line"></div>
+              <div class="line second"></div>
+              <div class="glow"></div>
+            </div>
+            <div class="metrics">
+              <div>
+                <span class="label">Sharpe</span>
+                <span class="value">1.92</span>
+              </div>
+              <div>
+                <span class="label">Max Drawdown</span>
+                <span class="value">-3.4%</span>
+              </div>
+              <div>
+                <span class="label">Hit Rate</span>
+                <span class="value">62%</span>
+              </div>
+            </div>
+          </div>
+          <div class="broker-pill">
+            <span class="icon">⚡</span>
+            <div>
+              <strong>Smart Router</strong>
+              <p>Auto-detects best broker venue per symbol.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="partners">
+        <div class="container">
+          <span>Connect instantly with:</span>
+          <div class="logos">
+            <span>NSE</span>
+            <span>ZERODHA</span>
+            <span>UPSTOX</span>
+            <span>ANGEL ONE</span>
+            <span>SAXO</span>
+            <span>OANDA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section features">
+      <div class="container">
+        <header class="section-header">
+          <p class="tag">Built for Speed + Stability</p>
+          <h2>Institutional-grade infrastructure that scales with your playbook.</h2>
+          <p>Design, backtest, deploy, and monitor strategies with tight feedback loops and flexible market connectivity.</p>
+        </header>
+        <div class="feature-grid">
+          <article>
+            <h3>Strategy Studio</h3>
+            <p>Python, Node, and REST APIs with sandboxed testing, walk-forward analysis, and integrated version control.</p>
+          </article>
+          <article>
+            <h3>Risk Engine</h3>
+            <p>Real-time margin checks, circuit breaker detection, dynamic hedging, and smart order slicing.</p>
+          </article>
+          <article>
+            <h3>Multi-Broker OMS</h3>
+            <p>Plug-and-play connectors for Indian equities, commodities, and global FX brokers, all managed via a single dashboard.</p>
+          </article>
+          <article>
+            <h3>Compliance Ready</h3>
+            <p>SEBI and ESMA aligned audit trails, user rights management, and encrypted data vaults.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="brokers" class="section brokers">
+      <div class="container">
+        <header class="section-header">
+          <p class="tag">Broker Flexibility</p>
+          <h2>One configuration. Infinite broker reach.</h2>
+          <p>TradeVerse normalizes broker APIs and market data so your strategies run unchanged across domestic and global venues.</p>
+        </header>
+        <div class="broker-grid">
+          <div class="broker-card">
+            <h3>India Equities &amp; F&amp;O</h3>
+            <ul>
+              <li>Broker adapters for Zerodha, Upstox, Angel One, ICICI Direct</li>
+              <li>NSE/BSE equity and derivatives coverage</li>
+              <li>Smart margin utilization with RMS callbacks</li>
+            </ul>
+          </div>
+          <div class="broker-card">
+            <h3>Commodity &amp; Currency</h3>
+            <ul>
+              <li>MCX metals, energy, and agri contracts</li>
+              <li>Cross-currency pairs on NSE FX and BSE FX</li>
+              <li>Latency-optimized co-location options</li>
+            </ul>
+          </div>
+          <div class="broker-card">
+            <h3>Global Forex &amp; CFDs</h3>
+            <ul>
+              <li>Saxo, OANDA, Interactive Brokers, IG</li>
+              <li>FIX, WebSocket, and MT5 bridge connectivity</li>
+              <li>24x5 liquidity intelligence and slippage control</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="platform" class="section platform">
+      <div class="container platform-layout">
+        <div>
+          <p class="tag">Command Center</p>
+          <h2>Monitor and rebalance strategies in real time.</h2>
+          <p>Stream P&amp;L, manage exposures, and trigger overrides from web, tablet, or mobile without rebuilding your models.</p>
+          <div class="platform-list">
+            <div>
+              <span class="icon">📈</span>
+              <strong>Dynamic dashboards</strong>
+              <p>Pin risk widgets and broker health tiles for instant oversight.</p>
+            </div>
+            <div>
+              <span class="icon">🛡️</span>
+              <strong>Guardrails</strong>
+              <p>Set soft/hard limits, auto flatten, and manual kill-switch.</p>
+            </div>
+            <div>
+              <span class="icon">🔄</span>
+              <strong>Sync everywhere</strong>
+              <p>Push alerts to Slack, Telegram, WhatsApp, or in-app notifications.</p>
+            </div>
+          </div>
+        </div>
+        <div class="platform-screen">
+          <div class="screen-top">
+            <span>Strategy Heatmap</span>
+            <span class="status">Live</span>
+          </div>
+          <div class="heatmap">
+            <span style="--intensity: 0.9"></span>
+            <span style="--intensity: 0.4"></span>
+            <span style="--intensity: 0.7"></span>
+            <span style="--intensity: 0.3"></span>
+            <span style="--intensity: 0.6"></span>
+            <span style="--intensity: 0.8"></span>
+            <span style="--intensity: 0.2"></span>
+            <span style="--intensity: 1"></span>
+            <span style="--intensity: 0.5"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section highlight">
+      <div class="container">
+        <div class="highlight-card">
+          <div>
+            <p class="tag light">Automation Edge</p>
+            <h2>Build pipelines that broker-proof your execution layer.</h2>
+            <p>TradeVerse abstracts order management so you can iterate on alpha. Swap brokers, switch exchanges, or hedge globally—without refactoring code.</p>
+          </div>
+          <div class="bullet-list">
+            <div>
+              <span class="icon">🧠</span>
+              <p>Strategy templates for trend, mean-reversion, stat-arb, and options.</p>
+            </div>
+            <div>
+              <span class="icon">🔌</span>
+              <p>SDKs for Python, Node, C#, and lightweight REST streaming.</p>
+            </div>
+            <div>
+              <span class="icon">☁️</span>
+              <p>Deploy on TradeVerse Cloud or self-host with Kubernetes blueprints.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <header class="section-header">
+          <p class="tag">Trusted Execution</p>
+          <h2>Powering desks from Mumbai to London.</h2>
+        </header>
+        <div class="testimonial-grid">
+          <blockquote>
+            <p>“We migrated 14 strategies in two weeks and cut latency by 28% while meeting SEBI audit checks automatically.”</p>
+            <cite>Quant Head, Mumbai Hedge Fund</cite>
+          </blockquote>
+          <blockquote>
+            <p>“FX execution with smart routing stabilized slippage in volatile USDINR sessions. The platform just scales.”</p>
+            <cite>Head Trader, Global Macro Desk</cite>
+          </blockquote>
+          <blockquote>
+            <p>“TradeVerse unified our India and FX flows. The risk engine is our nervous system now.”</p>
+            <cite>Director, Prop Trading Firm</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section pricing">
+      <div class="container">
+        <header class="section-header">
+          <p class="tag">Simple Plans</p>
+          <h2>Pick the stack that matches your desk.</h2>
+        </header>
+        <div class="pricing-grid">
+          <div class="plan">
+            <h3>Starter</h3>
+            <p class="price">₹12,500/mo</p>
+            <ul>
+              <li>2 live strategies</li>
+              <li>Single broker connection</li>
+              <li>Sandbox &amp; historical data access</li>
+              <li>Email &amp; chat support</li>
+            </ul>
+            <a href="#" class="primary">Start Trial</a>
+          </div>
+          <div class="plan featured">
+            <h3>Desk</h3>
+            <p class="price">₹38,500/mo</p>
+            <ul>
+              <li>10 live strategies</li>
+              <li>Multi-broker connectivity</li>
+              <li>Advanced risk engine</li>
+              <li>Dedicated success manager</li>
+            </ul>
+            <a href="#" class="primary">Book Demo</a>
+          </div>
+          <div class="plan">
+            <h3>Enterprise</h3>
+            <p class="price">Custom</p>
+            <ul>
+              <li>Unlimited strategies</li>
+              <li>Hybrid/on-prem deployment</li>
+              <li>FIX &amp; custom adapters</li>
+              <li>24/7 trade ops coverage</li>
+            </ul>
+            <a href="#" class="secondary">Contact Sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <div class="container">
+        <header class="section-header">
+          <p class="tag">Need Clarity?</p>
+          <h2>Frequently asked questions</h2>
+        </header>
+        <div class="faq-list">
+          <details open>
+            <summary>How quickly can we onboard a new broker?</summary>
+            <p>Most listed broker adapters are available instantly. Custom brokers can be integrated within 10 business days using our SDK and certification support.</p>
+          </details>
+          <details>
+            <summary>Do you support proprietary trading systems?</summary>
+            <p>Yes. Use our REST or SDK endpoints to plug in your in-house models. TradeVerse provides queuing, throttling, and fallback routing to protect your logic.</p>
+          </details>
+          <details>
+            <summary>Is TradeVerse compliant with Indian regulations?</summary>
+            <p>TradeVerse is engineered with SEBI guidelines in mind, supports audit-ready logs, and offers managed services for exchange certifications.</p>
+          </details>
+          <details>
+            <summary>What about forex liquidity outside India?</summary>
+            <p>Our global adapters connect to major FX prime brokers and liquidity providers with smart order routing, depth of book data, and overnight risk controls.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-final">
+      <div class="container">
+        <div>
+          <h2>Ready to algorithmically trade every broker?</h2>
+          <p>Launch smarter strategies with a platform built for global reach and local reliability.</p>
+        </div>
+        <form class="cta-form">
+          <input type="email" placeholder="Work email" required />
+          <button type="submit">Request Access</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">TradeVerse</div>
+        <p>Algo trading infrastructure for Indian and global desks.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Partners</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">API Docs</a></li>
+          <li><a href="#">Security</a></li>
+          <li><a href="#">Legal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@tradeverse.ai">hello@tradeverse.ai</a></li>
+          <li><a href="tel:+912261231234">+91 22 6123 1234</a></li>
+          <li><a href="#">WhatsApp Support</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span id="year"></span> TradeVerse Technologies Pvt. Ltd. All rights reserved.</small>
+      <div class="socials">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Twitter">𝕏</a>
+        <a href="#" aria-label="YouTube">▶</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
